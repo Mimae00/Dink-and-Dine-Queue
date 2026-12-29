@@ -1,4 +1,4 @@
-# 🏓 Dink &amp; Dine — Pickleball Queue
+# 🏓 OOO Dropouts — Pickleball Queue
 
 A front-end-only pickleball queue manager. No server, no database: everything
 runs in the browser and is saved to `localStorage`, so it can be hosted for free

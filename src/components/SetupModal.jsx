@@ -130,7 +130,7 @@ export default function SetupModal({ onComplete, theme, onToggleTheme }) {
         </button>
         <div className="brand center">
           <BrandLogo big />
-          <h1>Dink &amp; Dine</h1>
+          <h1>OOO Dropouts</h1>
           <p className="muted">Pickleball Queue System</p>
         </div>
 

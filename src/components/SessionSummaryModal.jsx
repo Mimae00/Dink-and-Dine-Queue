@@ -98,7 +98,7 @@ export default function SessionSummaryModal({ players, onClose, onNewSession }) 
           </p>
         )}
         <p className="muted">{totalGames} game{totalGames === 1 ? '' : 's'} played this session.</p>
-        <p className="thanks-tag">See you next time at Dink &amp; Dine.</p>
+        <p className="thanks-tag">See you next time at OOO Dropouts.</p>
       </div>
     )
   }

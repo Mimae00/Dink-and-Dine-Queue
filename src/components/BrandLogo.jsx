@@ -16,14 +16,14 @@ export default function BrandLogo({ big = false }) {
       <img
         className={`brand-logo clickable ${big ? 'big' : ''}`}
         src={src}
-        alt="Dink & Dine"
+        alt="OOO Dropouts"
         title="View logo"
         onError={() => setFailed(true)}
         onClick={() => setZoom(true)}
       />
       {zoom && (
         <div className="logo-viewer" onClick={() => setZoom(false)}>
-          <img className="logo-viewer-img" src={src} alt="Dink & Dine logo" />
+          <img className="logo-viewer-img" src={src} alt="OOO Dropouts logo" />
         </div>
       )}
     </>
