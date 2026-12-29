@@ -231,7 +231,7 @@ export default function SetupModal({ onComplete, theme, onToggleTheme }) {
                 ⓘ
               </button>
             </div>
-            {showImportHelp && <ImportHelp />}
+            {showImportHelp && <ImportHelp onClose={() => setShowImportHelp(false)} />}
 
             {notice && <p className="notice">{notice}</p>}
 

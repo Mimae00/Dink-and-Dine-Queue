@@ -211,7 +211,7 @@ export default function PlayersSidebar({
               ⓘ
             </button>
           </div>
-          {showImportHelp && <ImportHelp />}
+          {showImportHelp && <ImportHelp onClose={() => setShowImportHelp(false)} />}
         </div>
       )}
 
