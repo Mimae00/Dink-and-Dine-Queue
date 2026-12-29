@@ -209,9 +209,10 @@ p { margin: 0; }
   margin-top: 8px; font-size: 0.82rem; color: var(--green-dark);
   background: var(--tint-green); padding: 7px 10px; border-radius: 8px;
 }
-.import-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 10px 0 4px; }
+.import-row { display: flex; align-items: center; gap: 10px; margin: 10px 0 4px; }
+.import-row .btn { flex: 1; min-width: 0; }
 .import-line { display: flex; align-items: center; gap: 8px; }
-.import-line .btn { flex: 1; }
+.import-line .btn { flex: 1; min-width: 0; }
 .notice code {
   background: var(--fill-soft); padding: 1px 5px; border-radius: 4px; font-size: 0.78rem;
 }
@@ -495,7 +496,6 @@ p { margin: 0; }
   .modal { padding: 18px; }
   .add-player-row { flex-direction: column; align-items: stretch; }
   .add-player-row .gender-toggle { justify-content: center; }
-  .import-row { flex-direction: column; align-items: stretch; }
 }
 
 @media (max-width: 420px) {
