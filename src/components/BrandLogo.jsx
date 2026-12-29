@@ -10,7 +10,7 @@ export default function BrandLogo({ big = false }) {
     return <span className={`brand-mark ${big ? 'big' : ''}`}>🏓</span>
   }
 
-  const src = `${import.meta.env.BASE_URL}logo.png`
+  const src = `${import.meta.env.BASE_URL}logo.png?v=2`
   return (
     <>
       <img
